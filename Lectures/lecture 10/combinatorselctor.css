@@ -1,0 +1,20 @@
+h1>p{
+    color: blue;
+}
+
+div > h3 > p {
+    color: red;
+}
+
+.text.bold {
+    color: red;
+    font-weight: bold;
+}
+
+h2 + p {
+    color: green;
+}
+
+p.text {
+    color: red;
+}

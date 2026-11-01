@@ -1,0 +1,25 @@
+
+/*elemetselector*/
+p{
+    color: aqua;
+}
+
+/*class selector - Selects all elements with a particular class.*/
+.text{
+    color: blueviolet;
+}
+
+/*idselector - Selects an element with a specific ID*/
+#heading{
+    color: blue;
+}
+
+/*grouping selector-Applies the same style to multiple selectors.*/
+p,h1,h2{
+    font-style: italic;
+}
+
+/*universal selector*/
+*{
+    font-weight: 400;
+}

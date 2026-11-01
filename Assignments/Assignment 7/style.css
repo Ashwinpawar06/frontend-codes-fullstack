@@ -1,0 +1,41 @@
+div{
+    background-color: aqua;
+    height: 300px;
+    width: 500px;
+    border-radius: 20px;
+}
+header{
+    text-align: center;
+}
+h3,h2{
+    color: green;
+}
+li{
+    color: maroon;
+}
+p{
+    color: darkgray;
+}
+.explore{
+    color: blue;
+}
+#tips::before{
+    content: "Tip:";
+    color: green;
+}
+#featured{
+    text-align: center;
+    color: red;
+}
+.popular{
+    text-decoration: underline;
+}
+*{
+    font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.india{
+    text-decoration: none;
+}
