@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="container1">
+            <p>‹ › &nbsp; Core2web</p>
+            <h1>Contact Us Form</h1>
+            <p>
+                Create a simple Contact Us form using only HTML
+                (no Flex, no Grid and no CSS layout techniques).
+            </p>
+            <div class="requirementsbox">
+                <h3>◎ &nbsp; Requirements</h3>
+                <p>✓ &nbsp; Form title: "Contact Us"</p>
+                <p>✓ &nbsp; Input fields: Full Name, Email, Subject</p>
+                <p>✓ &nbsp; Message: Multiline textarea</p>
+                <p>✓ &nbsp; Submit button: "Send Message"</p>
+                <p>
+                    ✓ &nbsp; Use only basic HTML elements
+                    (e.g., h1, label, input, textarea, button)
+                </p>
+            </div>
+        </div>
+
+
+        <div class="container2">
+            <h2>✉</h2>
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you!</p>
+            <form>
+                <label for="id1">Full Name</label>
+                <br>
+
+                <input
+                    type="text"
+                    id="id1"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <br><br>
+                <label for="id2">Email Address</label>
+                <br>
+                <input type="email" id="id2" email_id="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+
+                <!-- Subject -->
+
+                <label for="subject">Subject</label>
+                <br>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter subject"
+                    required
+                >
+
+                <br><br>
+
+
+                <!-- Message -->
+
+                <label for="message">Message</label>
+                <br>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+                <br><br>
+                <button type="submit">➤ &nbsp; Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</body>
+</html>
